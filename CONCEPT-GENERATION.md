@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
-|ESTABLISHING FUNCTIONS|
+
 TEAM 6 | Functions from User Perspective | Functions from the Designer perspective
 -- | -- | --
 1 | Inserting the wire | Provision to insert the wire
@@ -23,5 +23,3 @@ TEAM 6 | Functions from User Perspective | Functions from the Designer perspecti
 
 
 
-FUNCTION TREE
-![image](https://user-images.githubusercontent.com/105656662/170004134-7d3b9c3b-8959-4d43-9649-299905e26abc.png)
